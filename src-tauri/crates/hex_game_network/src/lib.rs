@@ -2,6 +2,7 @@ pub mod ffi;
 pub mod handshake;
 pub mod integrity;
 pub mod protocol;
+pub mod seats;
 
 #[cfg(feature = "connection-diagnostics")]
 mod connection_diagnostics;
